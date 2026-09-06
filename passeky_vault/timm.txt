@@ -1,0 +1,10 @@
+题目内容：
+某企业在 passkey 迁移事故后留下了虚拟认证器、resident credential vault、浏览器侧 CTAP 探测记录和平台加密恢复数据。
+
+提示：
+
+`release_blob.bin` 是 `PVREL3` AES-256-GCM 密文，格式为 `magic(8)||nonce(12)||明文长度(LE32)||ciphertext||tag`，并令 `auth_base = target_assertion.authenticatorData[:37]`。
+
+`binding=SHA256("PVREL3"||auth_base||clientDataHash||credential_id)`，`key=HKDF-SHA256(salt=binding, ikm=prf_result, info="PasskeyVault/CTAP/PRF/release-v3", L=32)`，`nonce=SHA256("PVREL3/nonc"||auth_base||prf_result)[:12]`，`aad="PVREL3"||target_user_id||credential_id||clientDataHash`。
+
+使用上述 `key`、派生 `nonce`、`aad` 和末尾 GCM tag 解密即可得到 flag；所有字符串均按对应字节拼接。

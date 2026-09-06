@@ -1,0 +1,2 @@
+题目内容：
+MeshGate 是一个使用 XDP/eBPF 策略的边缘 service-mesh 网关。节点更换后，现场保留了 eBPF 对象、BTF 类型信息、map 快照、loader 状态和历史网络流量。

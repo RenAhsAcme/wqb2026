@@ -1,0 +1,2 @@
+题目内容：
+The flag is not stored as a plaintext string. The verifier checks the move route length, board boundary rules, FNV-1a path hash, score replay, a native gate, and a xorshift32-based encrypted byte array. A simple string search or hardcoded comparison is not enough to solve the challenge.

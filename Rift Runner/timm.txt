@@ -1,0 +1,2 @@
+题目内容：
+The challenge is not a plaintext-string search. The route must reach the goal, collect shards 1-4 in order, satisfy the energy constraint, pass anti-debug telemetry, match route hash and score constants, and pass a native gate from lib/x86/librtrack.so or lib/x86_64/librtrack.so. Only then will the final encrypted flag byte array be checked with a xorshift128 stream.

@@ -1,0 +1,6 @@
+题目内容：
+A developer implemented a tiny NTRU-like encryption scheme and believed that hiding the private key was enough.
+
+You are given the source code, the public key and the ciphertext.
+
+Analyze the parameters, recover the private polynomial and decrypt the flag.

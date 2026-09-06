@@ -1,0 +1,8 @@
+题目内容：
+A simplified ML-KEM-like decapsulation implementation was tested on a leaky device.
+
+The developers claim that no secret key is ever printed, and only public parameters,
+
+ciphertext samples, power traces and timing samples are released.
+
+Recover the secret polynomial and decrypt the flag.

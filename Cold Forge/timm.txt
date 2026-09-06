@@ -1,0 +1,2 @@
+题目内容：
+取证人员从 Cold Forge 的审批节点提取到 `frost_telemetry.json` 与 `sealed_release.json`。恢复正确的阈值私钥并重建发布签名，才能打开该发布包。
